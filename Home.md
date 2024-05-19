@@ -1,6 +1,6 @@
 Welcome to the Web-paint wiki!
 
-<div>1. 
+<div>
           <div class="text_panel" id="getting_started_panel">
             <h1>Начало работы</h1>
             <ol>
