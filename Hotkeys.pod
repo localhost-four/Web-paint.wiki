@@ -1,0 +1,42 @@
+        <h1>Горячие клавиши</h1>
+
+        <div class="leftsidebar_accordion_panel">
+          <table style="padding: 2em 0em;">
+            <tr>
+              <td style="width: 6em;">n/p (&larr;/&rarr;)</td>
+              <td>Следующее/предыдущее изображение</td>
+            </tr>
+            <tr>
+              <td>+&nbsp;/&nbsp;-&nbsp;/&nbsp;=</td>
+              <td>Увеличение/уменьшение масштаба/сброс</td>
+            </tr>
+            <tr>
+              <td>Ctrl + c</td>
+              <td>Копировать выбранные области</td>
+            </tr>
+            <tr>
+              <td>Ctrl + v</td>
+              <td>Вставить выбранные области</td>
+            </tr>
+            <tr>
+              <td>Ctrl + a</td>
+              <td>Выделить все области</td>
+            </tr>
+            <tr>
+              <td>Del, Bkspc</td>
+              <td>Удалить область с изображения</td>
+            </tr>
+            <tr>
+              <td>Esc</td>
+              <td>Отменить действие</td>
+            </tr>
+            <tr>
+              <td>Ctrl + s</td>
+              <td>Загрузить аннотации</td>
+            </tr>
+            <tr>
+              <td>Пробел</td>
+              <td>Переключение списка изображений</td>
+            </tr>
+          </table>
+        </div>
